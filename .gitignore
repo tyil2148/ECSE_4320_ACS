@@ -1,0 +1,4 @@
+# build products (rebuild with `make`)
+bin/
+build/
+*.o
