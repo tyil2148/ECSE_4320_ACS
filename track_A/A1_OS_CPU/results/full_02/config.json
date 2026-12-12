@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "profile": "full",
+  "seed": 7530,
+  "blocks": 8,
+  "work_mib": 8192,
+  "warm_mib": 128,
+  "allowed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pair": [
+    0,
+    2
+  ],
+  "selection": "distinct guest core IDs; common guest LLC",
+  "notes": ""
+}

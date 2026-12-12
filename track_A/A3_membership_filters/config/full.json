@@ -1,0 +1,12 @@
+{
+  "sizes": [1000000, 5000000, 10000000],
+  "trials": 5,
+  "queries": 1000000,
+  "negatives": 5000000,
+  "samples": 50000,
+  "min_ms": 60,
+  "max_threads": 8,
+  "update_capacity": 1000000,
+  "loads": [50, 70, 80, 90, 95, 97, 98],
+  "seed": 432003
+}

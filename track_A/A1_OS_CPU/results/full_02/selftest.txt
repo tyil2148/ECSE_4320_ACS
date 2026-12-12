@@ -1,0 +1,1 @@
+PASS: zero length, known wraparound, 256 seeded reference comparisons

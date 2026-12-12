@@ -1,0 +1,527 @@
+{
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04.3 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.3 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy",
+  "wsl_distro": "Ubuntu",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "matplotlib": null,
+  "compiler": {
+    "exit": 0,
+    "text": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+  },
+  "make": {
+    "exit": 0,
+    "text": "GNU Make 4.3\nBuilt for x86_64-pc-linux-gnu\nCopyright (C) 1988-2020 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law."
+  },
+  "lscpu": {
+    "exit": 0,
+    "text": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  12\nOn-line CPU(s) list:                     0-11\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen 5 PRO 7530U with Radeon Graphics\nCPU family:                              25\nModel:                                   80\nThread(s) per core:                      2\nCore(s) per socket:                      6\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                3992.36\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm\nVirtualization:                          AMD-V\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               192 KiB (6 instances)\nL1i cache:                               192 KiB (6 instances)\nL2 cache:                                3 MiB (6 instances)\nL3 cache:                                16 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-11\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: No microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected"
+  },
+  "scheduler_policy": 0,
+  "nice": 0,
+  "taskset": {
+    "exit": 0,
+    "text": "pid 6249's current affinity list: 0-11"
+  },
+  "topology": [
+    {
+      "cpu": 0,
+      "package": "0",
+      "core": "0",
+      "siblings": "0-1",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 1,
+      "package": "0",
+      "core": "0",
+      "siblings": "0-1",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "0-1",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 2,
+      "package": "0",
+      "core": "1",
+      "siblings": "2-3",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 3,
+      "package": "0",
+      "core": "1",
+      "siblings": "2-3",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "2-3",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 4,
+      "package": "0",
+      "core": "2",
+      "siblings": "4-5",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 5,
+      "package": "0",
+      "core": "2",
+      "siblings": "4-5",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "4-5",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 6,
+      "package": "0",
+      "core": "3",
+      "siblings": "6-7",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 7,
+      "package": "0",
+      "core": "3",
+      "siblings": "6-7",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "6-7",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 8,
+      "package": "0",
+      "core": "4",
+      "siblings": "8-9",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 9,
+      "package": "0",
+      "core": "4",
+      "siblings": "8-9",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "8-9",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 10,
+      "package": "0",
+      "core": "5",
+      "siblings": "10-11",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    },
+    {
+      "cpu": 11,
+      "package": "0",
+      "core": "5",
+      "siblings": "10-11",
+      "caches": [
+        {
+          "level": "1",
+          "type": "Data",
+          "size": "32K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "1",
+          "type": "Instruction",
+          "size": "32K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "2",
+          "type": "Unified",
+          "size": "512K",
+          "shared_cpu_list": "10-11",
+          "coherency_line_size": "64"
+        },
+        {
+          "level": "3",
+          "type": "Unified",
+          "size": "16384K",
+          "shared_cpu_list": "0-11",
+          "coherency_line_size": "64"
+        }
+      ]
+    }
+  ],
+  "start_state": {
+    "loadavg": "0.13 0.22 0.24 1/416 6288",
+    "mem_available": "MemAvailable:    5998460 kB",
+    "cpufreq": {
+      "0": {
+        "scaling_governor": null,
+        "scaling_cur_freq": null,
+        "scaling_min_freq": null,
+        "scaling_max_freq": null,
+        "scaling_driver": null
+      },
+      "2": {
+        "scaling_governor": null,
+        "scaling_cur_freq": null,
+        "scaling_min_freq": null,
+        "scaling_max_freq": null,
+        "scaling_driver": null
+      }
+    }
+  },
+  "smt_active": "1",
+  "smt_control": "on",
+  "thp": "always [madvise] never",
+  "perf_event_paranoid": "2",
+  "cpu_quota_v2_root": "max 100000",
+  "cgroup_membership": "0::/non-systemd",
+  "windows": {
+    "exit": 0,
+    "text": "{\"windows\":\"Microsoft Windows 11 Education\",\"build\":\"26300\",\"architecture\":\"64-bit\",\"visibleRamKiB\":15513832,\"processor\":\"AMD Ryzen 5 PRO 7530U with Radeon Graphics     \",\"cores\":6,\"logicalProcessors\":12,\"powerScheme\":\"Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)\",\"batteryStatusCode\":2}\r\n#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>"
+  },
+  "wsl_version": {
+    "exit": 0,
+    "text": "WSL version: 3.0.5.0\r\nKernel version: 6.18.58.1-1\r\nWSLg version: 1.0.79\r\nMSRDC version: 1.2.7391\r\nDirect3D version: 1.611.1-81528511\r\nDXCore version: 10.0.26100.1-240331-1435.ge-release\r\nWindows version: 10.0.26300.9974"
+  },
+  "source_sha256": {
+    "Makefile": "f404ddff244d460aa0362bc48d1604ef559f2afdca25084c1b187f3daec4bb09",
+    "src/bench.c": "f90b49876e54b3ab975ab1e375d5a7f64f90f49d635e7edd92821fd2d456cc4e",
+    "src/scan.c": "a8b416ca26bbc15c01948936b876445a3c4128db0a13b49b393d211affeba3e7",
+    "src/scan.h": "e7da6cc05025fc5338c448eb02fe09b9bed69660af98265033cc050f995c2786",
+    "scripts/analyze.py": "495035e774a37021def557bd1858d6ac407a77b0a8e11ca78e3e73c3dc688d8d",
+    "scripts/design.py": "175a4453b5cd60e63fa178ade3d9ee37fc7eeef6952289c1ef623c9aeb228064",
+    "scripts/environment.py": "53dcb53b9016eea379626a985b92e0e3d9d072aac5f0a68161ba90e0fa472e19",
+    "scripts/figures.py": "a3277817135927580cb751d272a1f96cebddda90b14051a85772b3805c44410b",
+    "scripts/run.py": "05f55783f62ac2ed8a0daa82c9b56fc53c669fdaf55972b0a4bd43db5e9a53ad",
+    "scripts/host.ps1": "213fff5766f09953c6d4a7754e3b3044ca6f3c4118cdf386ed6f630f6986ed65"
+  },
+  "binary_sha256": "9f04761c2b0f3143beb3da674f246c1bd6eeb8f90bd4d0c433bbf59b1ae76fe2",
+  "finish_state": {
+    "loadavg": "1.08 0.45 0.31 2/410 7037",
+    "mem_available": "MemAvailable:    5878512 kB",
+    "cpufreq": {
+      "0": {
+        "scaling_governor": null,
+        "scaling_cur_freq": null,
+        "scaling_min_freq": null,
+        "scaling_max_freq": null,
+        "scaling_driver": null
+      },
+      "2": {
+        "scaling_governor": null,
+        "scaling_cur_freq": null,
+        "scaling_min_freq": null,
+        "scaling_max_freq": null,
+        "scaling_driver": null
+      }
+    }
+  }
+}

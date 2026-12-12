@@ -1,0 +1,1 @@
+gcc -O3 -march=native -std=c11 -Wall -Wextra -Wpedantic -pthread -fno-lto src/bench.c src/scan.c -o /mnt/c/Users/yilmat2/Downloads/acs/TrackA/results/full_02/build/bench

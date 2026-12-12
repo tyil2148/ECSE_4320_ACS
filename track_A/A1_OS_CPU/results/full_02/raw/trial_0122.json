@@ -1,0 +1,36 @@
+{
+  "trial": 122,
+  "block": 8,
+  "set_kib": 8,
+  "mode": "solo",
+  "cpu_a": 2,
+  "cpu_b": 0,
+  "wall_ns": 73536458,
+  "workers": [
+    {
+      "id": 0,
+      "target": 2,
+      "mask_count": 1,
+      "first_cpu": 2,
+      "last_cpu": 2,
+      "set_bytes": 8192,
+      "passes": 1048576,
+      "bytes": 8589934592,
+      "warm_passes": 16384,
+      "expected": 344844179341312,
+      "actual": 344844179341312,
+      "start_delay_ns": 54259,
+      "finish_ns": 73536458,
+      "cpu_ns": 73535646,
+      "nvcsw": 0,
+      "nivcsw": 0,
+      "minflt": 0,
+      "majflt": 0,
+      "perf_state": "ok",
+      "perf_errno": 0,
+      "miss_count": 1519,
+      "perf_enabled_ns": 73510689,
+      "perf_running_ns": 73510689
+    }
+  ]
+}

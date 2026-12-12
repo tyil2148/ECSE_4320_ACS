@@ -1,0 +1,11 @@
+{
+  "profile": "full",
+  "trials_validated": 128,
+  "worker_checksums_and_masks_validated": 224,
+  "trials_with_all_pmu_counts": 128,
+  "pmu_worker_states": {
+    "ok": 224
+  },
+  "trial_ids_with_major_faults": [],
+  "trial_ids_with_start_delay_above_5pct": []
+}
